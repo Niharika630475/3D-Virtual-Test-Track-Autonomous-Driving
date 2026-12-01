@@ -1,0 +1,1130 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<OpenDRIVE>
+
+  <header date="2026-12-01T11:29:29" east="2.6031834914877226e+02" name="" north="1.1000000000000000e+02" revMajor="1" revMinor="4" south="-5.0000000000000000e+01" vendor="MathWorks" version="1.40" west="-7.9303963556323986e-01"/>
+
+  <road id="14" junction="2" length="1.7748124263098951e+01" name="Road 14">
+    <link/>
+    <planView>
+      <geometry hdg="4.1685334904029112e+00" length="4.4678550626730615e+00" s="0.0000000000000000e+00" x="2.2520740149948224e+02" y="7.0255683293529700e+01">
+        <spiral curvEnd="7.9618774656515845e-02" curvStart="1.0280789888623177e-03"/>
+      </geometry>
+      <geometry hdg="4.3334246888623458e+00" length="4.4762832519663371e+00" s="4.4678550626730615e+00" x="2.2309466357431435e+02" y="6.6324775628747915e+01">
+        <spiral curvEnd="4.7846330082879855e-02" curvStart="7.9618774656515845e-02"/>
+      </geometry>
+      <geometry hdg="4.6054205990045665e+00" length="4.4760797966640418e+00" s="8.9441383146393996e+00" x="2.2204816598729337e+02" y="6.1986716049032452e+01">
+        <spiral curvEnd="7.7589096272920891e-02" curvStart="4.7846330082879855e-02"/>
+      </geometry>
+      <geometry hdg="4.8823663412424807e+00" length="4.3279061517955082e+00" s="1.3420218111303441e+01" x="2.2212077765821630e+02" y="5.7524805509543526e+01">
+        <spiral curvEnd="0.0000000000000000e+00" curvStart="7.7589096272920891e-02"/>
+      </geometry>
+    </planView>
+    <elevationProfile>
+      <elevation a="0.0000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00" s="0.0000000000000000e+00"/>
+    </elevationProfile>
+    <lateralProfile>
+      <superelevation a="0.0000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00" s="0.0000000000000000e+00"/>
+    </lateralProfile>
+    <lanes>
+      <laneOffset a="2.3249999999999962e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00" s="0.0000000000000000e+00"/>
+      <laneSection s="0.0000000000000000e+00" singleSide="false">
+        <center>
+          <lane id="0" level="false" type="none">
+            <link>
+              <predecessor id="0"/>
+              <successor id="0"/>
+            </link>
+            <roadMark color="standard" height="0.0000000000000000e+00" laneChange="none" material="standard" sOffset="0.0000000000000000e+00" type="none" weight="standard" width="0.0000000000000000e+00"/>
+          </lane>
+        </center>
+        <right>
+          <lane id="-1" level="false" type="driving">
+            <link>
+              <predecessor id="0"/>
+              <successor id="0"/>
+            </link>
+            <width a="4.6499999999999924e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00" sOffset="0.0000000000000000e+00"/>
+            <roadMark color="standard" height="0.0000000000000000e+00" laneChange="none" material="standard" sOffset="0.0000000000000000e+00" type="none" weight="standard" width="0.0000000000000000e+00"/>
+          </lane>
+        </right>
+      </laneSection>
+    </lanes>
+    <objects/>
+    <signals/>
+  </road>
+
+  <road id="1" junction="-1" length="1.1754126216697759e+02" name="Elevated_Highway">
+    <link>
+      <predecessor elementId="1" elementType="junction"/>
+    </link>
+    <planView>
+      <geometry hdg="3.7155331525807309e+00" length="7.9857773262466090e+00" s="0.0000000000000000e+00" x="1.1166781159038997e+02" y="2.4502729851125757e+01">
+        <spiral curvEnd="-3.5402434601350982e-03" curvStart="-4.8110806081070320e-05"/>
+      </geometry>
+      <geometry hdg="3.7020433315275008e+00" length="7.9858424851380310e+00" s="7.9857773262466090e+00" x="1.0494339309005616e+02" y="2.0195311641354863e+01">
+        <arc curvature="-3.6613581266799226e-03"/>
+      </geometry>
+      <geometry hdg="3.6724856413257636e+00" length="7.9858193379133624e+00" s="1.5971619811384640e+01" x="9.8121269047846624e+01" y="1.6044679014027970e+01">
+        <arc curvature="-4.8554020258513219e-03"/>
+      </geometry>
+      <geometry hdg="3.6339626101036946e+00" length="7.9858240516536192e+00" s="2.3957439149298004e+01" x="9.1164480221334088e+01" y="1.2124402844027120e+01">
+        <arc curvature="-6.1582126260728001e-03"/>
+      </geometry>
+      <geometry hdg="3.5849332469519735e+00" length="7.9858229487058878e+00" s="3.1943263200951623e+01" x="8.4043344877429632e+01" y="8.5119061334362343e+00">
+        <arc curvature="-7.4442735474263156e-03"/>
+      </geometry>
+      <geometry hdg="3.5256503824748111e+00" length="7.9858217930423905e+00" s="3.9929086149657508e+01" x="7.6738011831940682e+01" y="5.2890328681449859e+00">
+        <arc curvature="-8.7319820441074947e-03"/>
+      </geometry>
+      <geometry hdg="3.4561307656452422e+00" length="7.9858372572774243e+00" s="4.7914907942699898e+01" x="6.9241204831808034e+01" y="2.5420951484027574e+00">
+        <arc curvature="-1.0024193331507171e-02"/>
+      </geometry>
+      <geometry hdg="3.3757340087323748e+00" length="7.9857527688048577e+00" s="5.5900745199977322e+01" x="6.1561130067442392e+01" y="3.6124895665203560e-01">
+        <arc curvature="-1.0177635614424196e-02"/>
+      </geometry>
+      <geometry hdg="3.2936363642398967e+00" length="7.9858372921235201e+00" s="6.3886497968782180e+01" x="5.3726927707190022e+01" y="-1.1755642619708198e+00">
+        <arc curvature="-8.9861477818083003e-03"/>
+      </geometry>
+      <geometry hdg="3.2215487318288538e+00" length="7.9858207808255344e+00" s="7.1872335260905700e+01" x="4.5796527134317380e+01" y="-2.1000239729934367e+00">
+        <arc curvature="-7.5178771234707554e-03"/>
+      </geometry>
+      <geometry hdg="3.1613638593677642e+00" length="7.9858235190027358e+00" s="7.9858156041731235e+01" x="3.7821844902806951e+01" y="-2.4980388694782953e+00">
+        <arc curvature="-6.0812610466654338e-03"/>
+      </geometry>
+      <geometry hdg="3.1126184667229233e+00" length="7.9858235264903215e+00" s="8.7843979560733970e+01" x="2.9836909763792640e+01" y="-2.4596986645025680e+00">
+        <arc curvature="-4.6391120027723968e-03"/>
+      </geometry>
+      <geometry hdg="3.0753890852245904e+00" length="7.9858233144300925e+00" s="9.5829803087224292e+01" x="2.1860734833731719e+01" y="-2.0768515450319445e+00">
+        <arc curvature="-3.1941183742805945e-03"/>
+      </geometry>
+      <geometry hdg="3.0497033276151511e+00" length="7.9234353482564188e+00" s="1.0381562640165438e+02" x="1.3900428615211153e+01" y="-1.4417649070353544e+00">
+        <arc curvature="-1.7758401040789181e-03"/>
+      </geometry>
+      <geometry hdg="3.0355128989052234e+00" length="5.8022004170667856e+00" s="1.1173906174991080e+02" x="5.9543742881262043e+00" y="-6.4646957375792979e-01">
+        <line/>
+      </geometry>
+    </planView>
+    <elevationProfile>
+      <elevation a="5.8816447649395727e+00" b="-2.0779837026774113e-02" c="-1.5939170771710532e-03" d="6.4137262246542623e-05" s="0.0000000000000000e+00"/>
+      <elevation a="5.6402492844337546e+00" b="-3.0708948261673214e-02" c="-2.3448098930533394e-03" d="1.2104334889057683e-04" s="7.9857773262466090e+00"/>
+      <elevation a="5.2988993929332429e+00" b="-4.0999125139286760e-02" c="-2.2369940381228312e-03" d="1.2930357731004072e-04" s="1.5971619811384640e+01"/>
+      <elevation a="4.8857079766644507e+00" b="-4.7806869592059272e-02" c="-2.1361899377369412e-03" d="1.3799592139183430e-04" s="2.3957439149298004e+01"/>
+      <elevation a="4.4287879218537967e+00" b="-5.1321269154771323e-02" c="-1.9921486955243729e-03" d="1.4377367552844046e-04" s="3.1943263200951623e+01"/>
+      <elevation a="3.9562521147276923e+00" b="-5.1597153381730404e-02" c="-1.7919044198569268e-03" d="1.4586262077609873e-04" s="3.9929086149657508e+01"/>
+      <elevation a="3.4962134415125568e+00" b="-4.8758550455585366e-02" c="-1.2665879349595139e-03" d="1.1343512057378095e-04" s="4.7914907942699898e+01"/>
+      <elevation a="3.0767847884348027e+00" b="-4.4430986367409407e-02" c="-7.2627090927750669e-04" d="5.7388487613275434e-05" s="5.5900745199977322e+01"/>
+      <elevation a="2.6979168576706227e+00" b="-4.2230395323730407e-02" c="-1.3582937102405211e-03" d="9.3809844293059411e-05" s="6.3886497968782180e+01"/>
+      <elevation a="2.3144512153464811e+00" b="-4.2803708781753887e-02" c="-1.4013604017429156e-03" d="9.6693298603930066e-05" s="7.1872335260905700e+01"/>
+      <elevation a="1.9250100490125068e+00" b="-4.3455426819717966e-02" c="-1.4201640473001133e-03" d="9.8151124371976452e-05" s="7.9858156041731235e+01"/>
+      <elevation a="1.5298029083322247e+00" b="-4.4083849684901040e-02" c="-1.4382581716933869e-03" d="9.9558248347576388e-05" s="8.7843979560733970e+01"/>
+      <elevation a="1.1290393429691594e+00" b="-4.4689042502567174e-02" c="-1.4556234322682354e-03" d="1.0091348556169122e-04" s="9.5829803087224292e+01"/>
+      <elevation a="7.2292890258683573e-01" b="-4.5269496006005855e-02" c="-1.4755612350713912e-03" d="1.0259575149580729e-04" s="1.0381562640165438e+02"/>
+      <elevation a="3.1168113684877863e-01" b="-4.5810561567808293e-02" c="-1.9767933381649749e-03" d="1.8415660123146199e-04" s="1.1173906174991080e+02"/>
+    </elevationProfile>
+    <lateralProfile>
+      <superelevation a="0.0000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00" s="0.0000000000000000e+00"/>
+    </lateralProfile>
+    <lanes>
+      <laneSection s="0.0000000000000000e+00" singleSide="false">
+        <left>
+          <lane id="2" level="false" type="driving">
+            <link>
+              <predecessor id="0"/>
+              <successor id="0"/>
+            </link>
+            <width a="3.5999999999999996e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00" sOffset="0.0000000000000000e+00"/>
+            <roadMark color="standard" height="0.0000000000000000e+00" laneChange="none" material="standard" sOffset="0.0000000000000000e+00" type="solid" weight="standard" width="1.4999999999999999e-01"/>
+          </lane>
+          <lane id="1" level="false" type="driving">
+            <link>
+              <predecessor id="0"/>
+              <successor id="0"/>
+            </link>
+            <width a="3.5999999999999996e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00" sOffset="0.0000000000000000e+00"/>
+            <roadMark color="standard" height="0.0000000000000000e+00" laneChange="none" material="standard" sOffset="0.0000000000000000e+00" type="broken" weight="standard" width="1.4999999999999999e-01">
+              <type name="broken" width="1.4999999999999999e-01">
+                <line length="3.0000000000000000e+00" rule="none" sOffset="0.0000000000000000e+00" space="9.0000000000000000e+00" tOffset="0.0000000000000000e+00" width="1.4999999999999999e-01"/>
+              </type>
+            </roadMark>
+          </lane>
+        </left>
+        <center>
+          <lane id="0" level="false" type="none">
+            <link>
+              <predecessor id="0"/>
+              <successor id="0"/>
+            </link>
+            <roadMark color="yellow" height="0.0000000000000000e+00" laneChange="none" material="standard" sOffset="0.0000000000000000e+00" type="solid solid" weight="standard" width="1.4999999999999999e-01"/>
+          </lane>
+        </center>
+        <right>
+          <lane id="-1" level="false" type="driving">
+            <link>
+              <predecessor id="0"/>
+              <successor id="0"/>
+            </link>
+            <width a="3.6000000000000001e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00" sOffset="0.0000000000000000e+00"/>
+            <roadMark color="standard" height="0.0000000000000000e+00" laneChange="none" material="standard" sOffset="0.0000000000000000e+00" type="broken" weight="standard" width="1.4999999999999999e-01">
+              <type name="broken" width="1.4999999999999999e-01">
+                <line length="3.0000000000000000e+00" rule="none" sOffset="0.0000000000000000e+00" space="9.0000000000000000e+00" tOffset="0.0000000000000000e+00" width="1.4999999999999999e-01"/>
+              </type>
+            </roadMark>
+          </lane>
+          <lane id="-2" level="false" type="driving">
+            <link>
+              <predecessor id="0"/>
+              <successor id="0"/>
+            </link>
+            <width a="3.6000000000000001e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00" sOffset="0.0000000000000000e+00"/>
+            <roadMark color="standard" height="0.0000000000000000e+00" laneChange="none" material="standard" sOffset="0.0000000000000000e+00" type="solid" weight="standard" width="1.4999999999999999e-01"/>
+          </lane>
+        </right>
+      </laneSection>
+    </lanes>
+    <objects>
+      <object hdg="-3.5849332469519735e+00" height="1.3999999999999999e+00" id="3" length="4.7000000000000002e+00" name="Occlusion_Truck" orientation="none" pitch="-0.0000000000000000e+00" radius="0.0000000000000000e+00" roll="0.0000000000000000e+00" s="3.6934070109006818e+01" t="1.2883750229314444e+01" type="truck" validLength="0.0000000000000000e+00" width="1.8000000000000000e+00" zOffset="-1.6816447649395725e+00"/>
+      <object hdg="3.1294430225011745e+00" height="1.3999999999999999e+00" id="1" length="4.7000000000000002e+00" name="Ego_Autonomous_Vehicle" orientation="none" pitch="-5.8687252577353140e-02" radius="0.0000000000000000e+00" roll="-1.4757780946321792e-04" s="1.1279958575973868e+02" t="1.2606629123207027e+00" type="car" validLength="0.0000000000000000e+00" width="1.8000000000000000e+00" zOffset="-5.8816447649395727e+00"/>
+    </objects>
+    <signals/>
+  </road>
+
+  <road id="2" junction="-1" length="9.5580072021557683e+01" name="Elevated_Highway">
+    <link>
+      <predecessor elementId="1" elementType="junction"/>
+      <successor elementId="2" elementType="junction"/>
+    </link>
+    <planView>
+      <geometry hdg="5.7394044444020009e-01" length="7.9857773261070797e+00" s="0.0000000000000000e+00" x="1.2833218862714273e+02" y="3.5497269988804334e+01">
+        <spiral curvEnd="-3.5402458751130272e-03" curvStart="-4.8110833785630022e-05"/>
+      </geometry>
+      <geometry hdg="5.6045061498353532e-01" length="7.9858424851805037e+00" s="7.9857773261070797e+00" x="1.3505660737289875e+02" y="3.9804687815037134e+01">
+        <arc curvature="-3.6613584236221785e-03"/>
+      </geometry>
+      <geometry hdg="5.3089292112868203e-01" length="7.9858193379071345e+00" s="1.5971619811287583e+01" x="1.4187873169305905e+02" y="4.3955319985461003e+01">
+        <arc curvature="-4.8554000341860699e-03"/>
+      </geometry>
+      <geometry hdg="4.9236990572365746e-01" length="7.9858240516532213e+00" s="2.3957439149194720e+01" x="1.4883552075581838e+02" y="4.7875595737022991e+01">
+        <arc curvature="-6.1582085566876249e-03"/>
+      </geometry>
+      <geometry hdg="4.4334057481770539e-01" length="7.9858229487254562e+00" s="3.1943263200847941e+01" x="1.5595665623298262e+02" y="5.1488092187222634e+01">
+        <arc curvature="-7.4442674381060515e-03"/>
+      </geometry>
+      <geometry hdg="3.8405775852146767e-01" length="7.9858217928380029e+00" s="3.9929086149573394e+01" x="1.6326198926842915e+02" y="5.4710965480025237e+01">
+        <arc curvature="-8.7319751328059619e-03"/>
+      </geometry>
+      <geometry hdg="3.1453821350296535e-01" length="7.9858372537749887e+00" s="4.7914907942411396e+01" x="1.7075879610466029e+02" y="5.7457903655865380e+01">
+        <arc curvature="-1.0024153358361534e-02"/>
+      </geometry>
+      <geometry hdg="2.3414131308918498e-01" length="7.9857525328372176e+00" s="5.5900745196186385e+01" x="1.7843887057991941e+02" y="5.9638750881688942e+01">
+        <arc curvature="-1.0177402907335565e-02"/>
+      </geometry>
+      <geometry hdg="1.5205570425959475e-01" length="7.9858400197389585e+00" s="6.3886497729023603e+01" x="1.8627307267175766e+02" y="6.1175565454923159e+01">
+        <arc curvature="-8.9923545859459959e-03"/>
+      </geometry>
+      <geometry hdg="7.9877051123554019e-02" length="7.9858066415683595e+00" s="7.1872337748762561e+01" x="1.9420347313596119e+02" y="6.2100026073786879e+01">
+        <arc curvature="-7.4794821827512204e-03"/>
+      </geometry>
+      <geometry hdg="2.0264628736149745e-02" length="7.9859001160099012e+00" s="7.9858144390330921e+01" x="2.0217815534211292e+02" y="6.2498041435216429e+01">
+        <arc curvature="-6.3539988224641172e-03"/>
+      </geometry>
+      <geometry hdg="6.2514521140895924e+00" length="7.7360275152168612e+00" s="8.7844044506340822e+01" x="2.1016309047985411e+02" y="6.2459701290725505e+01">
+        <spiral curvEnd="0.0000000000000000e+00" curvStart="-6.6853036413036466e-03"/>
+      </geometry>
+    </planView>
+    <elevationProfile>
+      <elevation a="5.8816447606137103e+00" b="-2.0779837586890823e-02" c="-1.5939171008662555e-03" d="6.4137263450334179e-05" s="0.0000000000000000e+00"/>
+      <elevation a="5.6402492746193404e+00" b="-3.0708948914335076e-02" c="-2.3448099257211432e-03" d="1.2104335104901297e-04" s="7.9857773261070797e+00"/>
+      <elevation a="5.2988993767950383e+00" b="-4.0999125841922134e-02" c="-2.2369940644685411e-03" d="1.2930357952881675e-04" s="1.5971619811287583e+01"/>
+      <elevation a="4.8857079542601198e+00" b="-4.7806870241993080e-02" c="-2.1361899558567940e-03" d="1.3799592354683980e-04" s="2.3957439149194720e+01"/>
+      <elevation a="4.4287878941338983e+00" b="-5.1321269648801217e-02" c="-1.9921487037069478e-03" d="1.4377367750752237e-04" s="3.1943263200847941e+01"/>
+      <elevation a="3.9562520835356914e+00" b="-5.1597153615159923e-02" c="-1.7919044194374364e-03" d="1.4586262279243573e-04" s="3.9929086149573394e+01"/>
+      <elevation a="3.4962134095848123e+00" b="-4.8758550411405574e-02" c="-1.2665877127682687e-03" d="1.1343509842488696e-04" s="4.7914907942411396e+01"/>
+      <elevation a="3.0767847594005757e+00" b="-4.4430986159988389e-02" c="-7.2627270524013997e-04" d="5.7388678135287907e-05" s="5.5900745196186385e+01"/>
+      <elevation a="2.6979168300413487e+00" b="-4.2230393178903203e-02" c="-1.3582816612853349e-03" d="9.3808624727338119e-05" s="6.3886497729023603e+01"/>
+      <elevation a="2.3144511891047981e+00" b="-4.2803714479971562e-02" c="-1.4014243359753464e-03" d="9.6699718724636843e-05" s="7.1872337748762561e+01"/>
+      <elevation a="1.9250100252080840e+00" b="-4.3455358669800596e-02" c="-1.4199142769811028e-03" d="9.8127200303755411e-05" s="7.9858144390330921e+01"/>
+      <elevation a="1.5298028879461554e+00" b="-4.4085145820986563e-02" c="-1.4363716745305886e-03" d="9.9326764102286480e-05" s="8.7844044506340822e+01"/>
+    </elevationProfile>
+    <lateralProfile>
+      <superelevation a="0.0000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00" s="0.0000000000000000e+00"/>
+    </lateralProfile>
+    <lanes>
+      <laneSection s="0.0000000000000000e+00" singleSide="false">
+        <left>
+          <lane id="2" level="false" type="driving">
+            <link>
+              <predecessor id="0"/>
+              <successor id="0"/>
+            </link>
+            <width a="3.6000000000000001e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00" sOffset="0.0000000000000000e+00"/>
+            <roadMark color="standard" height="0.0000000000000000e+00" laneChange="none" material="standard" sOffset="0.0000000000000000e+00" type="solid" weight="standard" width="1.4999999999999999e-01"/>
+          </lane>
+          <lane id="1" level="false" type="driving">
+            <link>
+              <predecessor id="0"/>
+              <successor id="0"/>
+            </link>
+            <width a="3.6000000000000001e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00" sOffset="0.0000000000000000e+00"/>
+            <roadMark color="standard" height="0.0000000000000000e+00" laneChange="none" material="standard" sOffset="0.0000000000000000e+00" type="broken" weight="standard" width="1.4999999999999999e-01">
+              <type name="broken" width="1.4999999999999999e-01">
+                <line length="3.0000000000000000e+00" rule="none" sOffset="0.0000000000000000e+00" space="9.0000000000000000e+00" tOffset="0.0000000000000000e+00" width="1.4999999999999999e-01"/>
+              </type>
+            </roadMark>
+          </lane>
+        </left>
+        <center>
+          <lane id="0" level="false" type="none">
+            <link>
+              <predecessor id="0"/>
+              <successor id="0"/>
+            </link>
+            <roadMark color="yellow" height="0.0000000000000000e+00" laneChange="none" material="standard" sOffset="0.0000000000000000e+00" type="solid solid" weight="standard" width="1.4999999999999999e-01"/>
+          </lane>
+        </center>
+        <right>
+          <lane id="-1" level="false" type="driving">
+            <link>
+              <predecessor id="0"/>
+              <successor id="0"/>
+            </link>
+            <width a="3.5999999999999996e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00" sOffset="0.0000000000000000e+00"/>
+            <roadMark color="standard" height="0.0000000000000000e+00" laneChange="none" material="standard" sOffset="0.0000000000000000e+00" type="broken" weight="standard" width="1.4999999999999999e-01">
+              <type name="broken" width="1.4999999999999999e-01">
+                <line length="3.0000000000000000e+00" rule="none" sOffset="0.0000000000000000e+00" space="9.0000000000000000e+00" tOffset="0.0000000000000000e+00" width="1.4999999999999999e-01"/>
+              </type>
+            </roadMark>
+          </lane>
+          <lane id="-2" level="false" type="driving">
+            <link>
+              <predecessor id="0"/>
+              <successor id="0"/>
+            </link>
+            <width a="3.5999999999999996e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00" sOffset="0.0000000000000000e+00"/>
+            <roadMark color="standard" height="0.0000000000000000e+00" laneChange="none" material="standard" sOffset="0.0000000000000000e+00" type="solid" weight="standard" width="1.4999999999999999e-01"/>
+          </lane>
+        </right>
+      </laneSection>
+    </lanes>
+    <objects>
+      <object hdg="4.3978507668817244e+00" height="1.7000000000000000e+00" id="4" length="4.0000000000000002e-01" name="Pedestrian" orientation="none" pitch="-0.0000000000000000e+00" radius="0.0000000000000000e+00" roll="-5.3915454500351338e-02" s="5.0909443341756329e+01" t="-9.9548642746009683e+00" type="pedestrian" validLength="0.0000000000000000e+00" width="5.9999999999999998e-01" zOffset="-2.3816447606137103e+00"/>
+    </objects>
+    <signals/>
+  </road>
+
+  <road id="10" junction="1" length="2.4000000000000000e+01" name="Road 10">
+    <link/>
+    <planView>
+      <geometry hdg="1.5707963267948966e+00" length="2.4000000000000000e+01" s="0.0000000000000000e+00" x="1.2000000000000000e+02" y="1.8000000000000000e+01">
+        <line/>
+      </geometry>
+    </planView>
+    <elevationProfile>
+      <elevation a="6.0000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00" s="0.0000000000000000e+00"/>
+    </elevationProfile>
+    <lateralProfile>
+      <superelevation a="0.0000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00" s="0.0000000000000000e+00"/>
+    </lateralProfile>
+    <lanes>
+      <laneOffset a="3.5750000000000028e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00" s="0.0000000000000000e+00"/>
+      <laneSection s="0.0000000000000000e+00" singleSide="false">
+        <center>
+          <lane id="0" level="false" type="none">
+            <link>
+              <predecessor id="0"/>
+              <successor id="0"/>
+            </link>
+            <roadMark color="standard" height="0.0000000000000000e+00" laneChange="none" material="standard" sOffset="0.0000000000000000e+00" type="none" weight="standard" width="0.0000000000000000e+00"/>
+          </lane>
+        </center>
+        <right>
+          <lane id="-1" level="false" type="driving">
+            <link>
+              <predecessor id="0"/>
+              <successor id="0"/>
+            </link>
+            <width a="7.1500000000000057e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00" sOffset="0.0000000000000000e+00"/>
+            <roadMark color="standard" height="0.0000000000000000e+00" laneChange="none" material="standard" sOffset="0.0000000000000000e+00" type="none" weight="standard" width="0.0000000000000000e+00"/>
+          </lane>
+        </right>
+      </laneSection>
+    </lanes>
+    <objects/>
+    <signals/>
+  </road>
+
+  <road id="3" junction="-1" length="6.8000000000000000e+01" name="Urban_Intersection">
+    <link>
+      <predecessor elementId="1" elementType="junction"/>
+    </link>
+    <planView>
+      <geometry hdg="4.7123889803846897e+00" length="6.8000000000000000e+01" s="0.0000000000000000e+00" x="1.2000000000000000e+02" y="1.8000000000000000e+01">
+        <line/>
+      </geometry>
+    </planView>
+    <elevationProfile>
+      <elevation a="6.0000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00" s="0.0000000000000000e+00"/>
+    </elevationProfile>
+    <lateralProfile>
+      <superelevation a="0.0000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00" s="0.0000000000000000e+00"/>
+    </lateralProfile>
+    <lanes>
+      <laneSection s="0.0000000000000000e+00" singleSide="false">
+        <left>
+          <lane id="1" level="false" type="restricted">
+            <link>
+              <predecessor id="0"/>
+              <successor id="0"/>
+            </link>
+            <width a="3.5000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00" sOffset="0.0000000000000000e+00"/>
+            <roadMark color="standard" height="0.0000000000000000e+00" laneChange="none" material="standard" sOffset="0.0000000000000000e+00" type="solid" weight="standard" width="1.4999999999999999e-01"/>
+          </lane>
+        </left>
+        <center>
+          <lane id="0" level="false" type="none">
+            <link>
+              <predecessor id="0"/>
+              <successor id="0"/>
+            </link>
+            <roadMark color="yellow" height="0.0000000000000000e+00" laneChange="none" material="standard" sOffset="0.0000000000000000e+00" type="solid solid" weight="standard" width="1.4999999999999999e-01"/>
+          </lane>
+        </center>
+        <right>
+          <lane id="-1" level="false" type="driving">
+            <link>
+              <predecessor id="0"/>
+              <successor id="0"/>
+            </link>
+            <width a="3.5000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00" sOffset="0.0000000000000000e+00"/>
+            <roadMark color="standard" height="0.0000000000000000e+00" laneChange="none" material="standard" sOffset="0.0000000000000000e+00" type="solid" weight="standard" width="1.4999999999999999e-01"/>
+          </lane>
+        </right>
+      </laneSection>
+    </lanes>
+    <objects>
+      <object hdg="-3.1415926535897931e+00" height="1.3999999999999999e+00" id="2" length="4.7000000000000002e+00" name="Crossing_Traffic_Car" orientation="none" pitch="-0.0000000000000000e+00" radius="0.0000000000000000e+00" roll="0.0000000000000000e+00" s="6.3000000000000000e+01" t="0.0000000000000000e+00" type="car" validLength="0.0000000000000000e+00" width="1.8000000000000000e+00" zOffset="0.0000000000000000e+00"/>
+    </objects>
+    <signals/>
+  </road>
+
+  <road id="4" junction="-1" length="6.8000000000000000e+01" name="Urban_Intersection">
+    <link>
+      <predecessor elementId="1" elementType="junction"/>
+    </link>
+    <planView>
+      <geometry hdg="1.5707963267948966e+00" length="6.8000000000000000e+01" s="0.0000000000000000e+00" x="1.2000000000000000e+02" y="4.2000000000000000e+01">
+        <line/>
+      </geometry>
+    </planView>
+    <elevationProfile>
+      <elevation a="6.0000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00" s="0.0000000000000000e+00"/>
+    </elevationProfile>
+    <lateralProfile>
+      <superelevation a="0.0000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00" s="0.0000000000000000e+00"/>
+    </lateralProfile>
+    <lanes>
+      <laneSection s="0.0000000000000000e+00" singleSide="false">
+        <left>
+          <lane id="1" level="false" type="driving">
+            <link>
+              <predecessor id="0"/>
+              <successor id="0"/>
+            </link>
+            <width a="3.5000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00" sOffset="0.0000000000000000e+00"/>
+            <roadMark color="standard" height="0.0000000000000000e+00" laneChange="none" material="standard" sOffset="0.0000000000000000e+00" type="solid" weight="standard" width="1.4999999999999999e-01"/>
+          </lane>
+        </left>
+        <center>
+          <lane id="0" level="false" type="none">
+            <link>
+              <predecessor id="0"/>
+              <successor id="0"/>
+            </link>
+            <roadMark color="yellow" height="0.0000000000000000e+00" laneChange="none" material="standard" sOffset="0.0000000000000000e+00" type="solid solid" weight="standard" width="1.4999999999999999e-01"/>
+          </lane>
+        </center>
+        <right>
+          <lane id="-1" level="false" type="restricted">
+            <link>
+              <predecessor id="0"/>
+              <successor id="0"/>
+            </link>
+            <width a="3.5000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00" sOffset="0.0000000000000000e+00"/>
+            <roadMark color="standard" height="0.0000000000000000e+00" laneChange="none" material="standard" sOffset="0.0000000000000000e+00" type="solid" weight="standard" width="1.4999999999999999e-01"/>
+          </lane>
+        </right>
+      </laneSection>
+    </lanes>
+    <objects/>
+    <signals/>
+  </road>
+
+  <road id="6" junction="-1" length="9.4915085386114740e+01" name="Exit_Roundabout">
+    <link>
+      <predecessor elementId="2" elementType="junction"/>
+      <successor elementId="2" elementType="junction"/>
+    </link>
+    <planView>
+      <geometry hdg="8.3049939151406516e-01" length="7.8983420776807103e+00" s="0.0000000000000000e+00" x="2.2520740149948224e+02" y="7.0255683293529700e+01">
+        <spiral curvEnd="-7.6268470145690562e-02" curvStart="-9.9414330029012920e-04"/>
+      </geometry>
+      <geometry hdg="5.5002258251296199e-01" length="7.9466572404689924e+00" s="7.8983420776807103e+00" x="2.3099843135650113e+02" y="7.5587551501794536e+01">
+        <spiral curvEnd="-5.1490815634191528e-02" curvStart="-7.6268470145690562e-02"/>
+      </geometry>
+      <geometry hdg="7.0073098852762999e-02" length="1.2396569518915257e+00" s="1.5844999318149704e+01" x="2.3851100985447485e+02" y="7.7938285820093682e+01">
+        <spiral curvEnd="2.5288966970819182e+01" curvStart="-5.1490815634191528e-02"/>
+      </geometry>
+      <geometry hdg="5.0718876080713751e-03" length="9.9173750391040727e-01" s="1.7084656270041229e+01" x="2.3974924118278187e+02" y="7.7993156365017896e+01">
+        <spiral curvEnd="-5.4329387050455702e-02" curvStart="2.5288966970819182e+01"/>
+      </geometry>
+      <geometry hdg="6.2349061460271384e+00" length="1.2396930163407944e+00" s="1.8076393773951636e+01" x="2.4074075647861281e+02" y="7.7978439105046093e+01">
+        <spiral curvEnd="-5.5046359807959869e-02" curvStart="-5.4329387050455702e-02"/>
+      </geometry>
+      <geometry hdg="6.1671499655889939e+00" length="9.9177405083835879e-01" s="1.9316086790292431e+01" x="2.4197670461981048e+02" y="7.7885178802420654e+01">
+        <spiral curvEnd="-5.5370918428024940e-02" curvStart="-5.5046359807959869e-02"/>
+      </geometry>
+      <geometry hdg="6.1124894037995530e+00" length="1.2397389854391179e+00" s="2.0307860841130790e+01" x="2.4295913315236857e+02" y="7.7750225823486389e+01">
+        <spiral curvEnd="-5.5655571602522970e-02" curvStart="-5.5370918428024940e-02"/>
+      </geometry>
+      <geometry hdg="6.0437517303068162e+00" length="9.9180313689313948e-01" s="2.1547599826569908e+01" x="2.4417437382517500e+02" y="7.7506197841037689e+01">
+        <spiral curvEnd="-5.6056810094674295e-02" curvStart="-5.5655571602522970e-02"/>
+      </geometry>
+      <geometry hdg="5.9884565638230525e+00" length="1.2397831964955905e+00" s="2.2539402963463047e+01" x="2.4513268986580226e+02" y="7.7251118836670500e+01">
+        <spiral curvEnd="-5.6504177041499619e-02" curvStart="-5.6056810094674295e-02"/>
+      </geometry>
+      <geometry hdg="5.9186016858580608e+00" length="7.9351309034677833e+00" s="2.3779186159958638e+01" x="2.4630826865303806e+02" y="7.6858153037140440e+01">
+        <spiral curvEnd="-5.4022470435643136e-02" curvStart="-5.6504177041499619e-02"/>
+      </geometry>
+      <geometry hdg="5.4800965476273777e+00" length="7.9398896615228018e+00" s="3.1714317063426421e+01" x="2.5289884259075887e+02" y="7.2554117412650641e+01">
+        <spiral curvEnd="-5.9456245470502496e-02" curvStart="-5.4022470435643136e-02"/>
+      </geometry>
+      <geometry hdg="5.0303626153309215e+00" length="7.9349738126365423e+00" s="3.9654206724949219e+01" x="2.5703690269694755e+02" y="6.5855540738551085e+01">
+        <spiral curvEnd="-5.0587957200652602e-02" curvStart="-5.9456245470502496e-02"/>
+      </geometry>
+      <geometry hdg="4.5941176166469875e+00" length="7.9222612686056166e+00" s="4.7589180537585761e+01" x="2.5783061772803188e+02" y="5.8023347571618608e+01">
+        <spiral curvEnd="-5.8460270409989426e-02" curvStart="-5.0587957200652602e-02"/>
+      </geometry>
+      <geometry hdg="4.1598280411004041e+00" length="7.9378037114333324e+00" s="5.5511441806191378e+01" x="2.5533055138379507e+02" y="5.0571699575914849e+01">
+        <spiral curvEnd="-5.4803299989015182e-02" curvStart="-5.8460270409989426e-02"/>
+      </geometry>
+      <geometry hdg="3.7124123292669715e+00" length="7.9359524653440872e+00" s="6.3449245517624711e+01" x="2.4984224315582338e+02" y="4.4928577571073262e+01">
+        <arc curvature="-5.5581862621336568e-02"/>
+      </geometry>
+      <geometry hdg="3.2712929040537211e+00" length="7.9344360364164288e+00" s="7.1385197982968805e+01" x="2.4246944450445454e+02" y="4.2170115103265253e+01">
+        <spiral curvEnd="-5.1684531180503847e-02" curvStart="-5.6282433274458477e-02"/>
+      </geometry>
+      <geometry hdg="2.8384790368468877e+00" length="7.9457751910640582e+00" s="7.9319634019385234e+01" x="2.3462463851756999e+02" y="4.2821360841394679e+01">
+        <spiral curvEnd="-7.4268231287916139e-02" curvStart="-5.1684531180503847e-02"/>
+      </geometry>
+      <geometry hdg="2.3517098653952377e+00" length="7.6496761756654479e+00" s="8.7265409210449292e+01" x="2.2780787982263524e+02" y="4.6757938694988439e+01">
+        <spiral curvEnd="0.0000000000000000e+00" curvStart="-7.4268231287916139e-02"/>
+      </geometry>
+    </planView>
+    <elevationProfile>
+      <elevation a="0.0000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00" s="0.0000000000000000e+00"/>
+    </elevationProfile>
+    <lateralProfile>
+      <superelevation a="0.0000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00" s="0.0000000000000000e+00"/>
+    </lateralProfile>
+    <lanes>
+      <laneOffset a="-2.2500000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00" s="0.0000000000000000e+00"/>
+      <laneSection s="0.0000000000000000e+00" singleSide="false">
+        <left>
+          <lane id="1" level="false" type="driving">
+            <link>
+              <predecessor id="0"/>
+              <successor id="0"/>
+            </link>
+            <width a="4.5000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00" sOffset="0.0000000000000000e+00"/>
+            <roadMark color="standard" height="0.0000000000000000e+00" laneChange="none" material="standard" sOffset="0.0000000000000000e+00" type="solid" weight="standard" width="1.4999999999999999e-01"/>
+          </lane>
+        </left>
+        <center>
+          <lane id="0" level="false" type="none">
+            <link>
+              <predecessor id="0"/>
+              <successor id="0"/>
+            </link>
+            <roadMark color="yellow" height="0.0000000000000000e+00" laneChange="none" material="standard" sOffset="0.0000000000000000e+00" type="solid" weight="standard" width="1.4999999999999999e-01"/>
+          </lane>
+        </center>
+      </laneSection>
+    </lanes>
+    <objects/>
+    <signals/>
+  </road>
+
+  <road id="8" junction="1" length="1.9932278096409018e+01" name="Road 8">
+    <link/>
+    <planView>
+      <geometry hdg="7.0668919314027079e-01" length="5.0628963718407674e+00" s="0.0000000000000000e+00" x="1.1166781159038997e+02" y="2.4502729851125757e+01">
+        <spiral curvEnd="7.5775659415135893e-02" curvStart="9.6224861707432932e-04"/>
+      </geometry>
+      <geometry hdg="8.8354586926369305e-01" length="4.9958130725085725e+00" s="5.0628963718407674e+00" x="1.1533150635383041e+02" y="2.7990963717814701e+01">
+        <spiral curvEnd="3.9153120215267345e-02" curvStart="7.5775659415135893e-02"/>
+      </geometry>
+      <geometry hdg="1.1541292869364357e+00" length="4.9872473760626868e+00" s="1.0058709444349340e+01" x="1.1790286406140490e+02" y="3.2256830946395191e+01">
+        <spiral curvEnd="5.1390348146940254e-02" curvStart="3.9153120215267345e-02"/>
+      </geometry>
+      <geometry hdg="1.3798866040839952e+00" length="4.8863212759969912e+00" s="1.5045956820412027e+01" x="1.1943081114901818e+02" y="3.6991436814827189e+01">
+        <spiral curvEnd="0.0000000000000000e+00" curvStart="5.1390348146940254e-02"/>
+      </geometry>
+    </planView>
+    <elevationProfile>
+      <elevation a="5.8816447649395727e+00" b="1.0012825195156760e-02" c="2.8313678105405153e-04" d="-6.2795317423587860e-05" s="0.0000000000000000e+00"/>
+      <elevation a="5.9321149696109803e+00" b="7.5536533997023385e-03" c="3.1124462322883184e-04" d="-7.0242719006172156e-05" s="5.0628963718407674e+00"/>
+      <elevation a="5.9692368144286307e+00" b="5.0175681298198112e-03" c="2.9810537761008985e-04" d="-7.6915746303640500e-05" s="1.0058709444349340e+01"/>
+      <elevation a="5.9921601716906228e+00" b="2.0566961037997750e-03" c="1.1468296265073548e-04" d="-4.1472736814387558e-05" s="1.5045956820412027e+01"/>
+    </elevationProfile>
+    <lateralProfile>
+      <superelevation a="-0.0000000000000000e+00" b="-1.1512164352016653e-04" c="-5.1038580614912179e-06" d="1.9989476874487359e-06" s="0.0000000000000000e+00"/>
+      <superelevation a="-4.4871733229069741e-04" b="-1.1476869470514614e-05" c="3.7485268769609052e-07" d="1.0529101851680360e-07" s="5.0628963718407674e+00"/>
+      <superelevation a="-4.8281909189607457e-04" b="-6.1203355817353617e-06" c="2.1172506991475759e-05" d="-2.0593245990228617e-06" s="1.0058709444349340e+01"/>
+      <superelevation a="-2.3433001145023802e-04" b="4.2657330762286594e-05" c="1.8198267829957267e-06" d="-2.4312548369076205e-07" s="1.5045956820412027e+01"/>
+    </lateralProfile>
+    <lanes>
+      <laneOffset a="7.2749999999999977e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00" s="0.0000000000000000e+00"/>
+      <laneSection s="0.0000000000000000e+00" singleSide="false">
+        <center>
+          <lane id="0" level="false" type="none">
+            <link>
+              <predecessor id="0"/>
+              <successor id="0"/>
+            </link>
+            <roadMark color="standard" height="0.0000000000000000e+00" laneChange="none" material="standard" sOffset="0.0000000000000000e+00" type="none" weight="standard" width="0.0000000000000000e+00"/>
+          </lane>
+        </center>
+        <right>
+          <lane id="-1" level="false" type="driving">
+            <link>
+              <predecessor id="0"/>
+              <successor id="0"/>
+            </link>
+            <width a="1.4549999999999995e+01" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00" sOffset="0.0000000000000000e+00"/>
+            <roadMark color="standard" height="0.0000000000000000e+00" laneChange="none" material="standard" sOffset="0.0000000000000000e+00" type="none" weight="standard" width="0.0000000000000000e+00"/>
+          </lane>
+        </right>
+      </laneSection>
+    </lanes>
+    <objects/>
+    <signals/>
+  </road>
+
+  <road id="12" junction="2" length="1.0662867179505009e+01" name="Road 12">
+    <link/>
+    <planView>
+      <geometry hdg="5.8291823890007990e+00" length="4.3081675086725674e-01" s="0.0000000000000000e+00" x="2.1813926539441948e+02" y="6.2076853870531473e+01">
+        <spiral curvEnd="-4.1806355180845869e-02" curvStart="-3.4262754339382260e-03"/>
+      </geometry>
+      <geometry hdg="5.8210025851994107e+00" length="3.4470430103273708e-01" s="4.3081675086725674e-01" x="2.1852605823879162e+02" y="6.1887155172435762e+01">
+        <spiral curvEnd="-6.9920721409435740e-02" curvStart="-4.1806355180845869e-02"/>
+      </geometry>
+      <geometry hdg="5.8025355183889840e+00" length="4.3098576382401532e-01" s="7.7552105189999376e-01" x="2.1883363215920889e+02" y="6.1731573238262207e+01">
+        <spiral curvEnd="-1.0507381587904377e-01" curvStart="-6.9920721409435740e-02"/>
+      </geometry>
+      <geometry hdg="5.7668838879271114e+00" length="3.4489982673868314e-01" s="1.2065068157240091e+00" x="2.1921311019138878e+02" y="6.1527344830685365e+01">
+        <spiral curvEnd="-1.3861482616911028e-01" curvStart="-1.0507381587904377e-01"/>
+      </geometry>
+      <geometry hdg="5.7261364044412923e+00" length="4.3127660433901616e-01" s="1.5514066424626922e+00" x="2.1951053359510607e+02" y="6.1352807578897021e+01">
+        <spiral curvEnd="-1.8476551148453829e-01" curvStart="-1.3861482616911028e-01"/>
+      </geometry>
+      <geometry hdg="5.6593558632352599e+00" length="3.4512548913155028e-01" s="1.9826832468017084e+00" x="2.1987061544957280e+02" y="6.1115650267512571e+01">
+        <spiral curvEnd="-2.2867207794160388e-01" curvStart="-1.8476551148453829e-01"/>
+      </geometry>
+      <geometry hdg="5.5906095987967754e+00" length="4.2885211642679177e-01" s="2.3278087359332584e+00" x="2.2014561288933919e+02" y="6.0907246502191278e+01">
+        <spiral curvEnd="-2.7950062428513578e-01" curvStart="-2.2867207794160388e-01"/>
+      </geometry>
+      <geometry hdg="5.4791997737396638e+00" length="4.1829093924394956e-01" s="2.7566608523600502e+00" x="2.2046568775077955e+02" y="6.0618193679651142e+01">
+        <spiral curvEnd="-2.2344715251754499e-01" curvStart="-2.7950062428513578e-01"/>
+      </geometry>
+      <geometry hdg="5.3735640304305674e+00" length="3.3456235725982530e-01" s="3.1749517916039998e+00" x="2.2074216152730145e+02" y="6.0304540054721890e+01">
+        <spiral curvEnd="-1.8998010425047387e-01" curvStart="-2.2344715251754499e-01"/>
+      </geometry>
+      <geometry hdg="5.3038042180161105e+00" length="4.1808677155978691e-01" s="3.5095141488638251e+00" x="2.2094032558982286e+02" y="6.0035037796621481e+01">
+        <spiral curvEnd="-1.5696104862385282e-01" curvStart="-1.8998010425047387e-01"/>
+      </geometry>
+      <geometry hdg="5.2299549614152996e+00" length="3.3436790598808486e-01" s="3.9276009204236120e+00" x="2.2116265032613919e+02" y="5.9681049578487688e+01">
+        <spiral curvEnd="-1.3430095841676240e-01" curvStart="-1.5696104862385282e-01"/>
+      </geometry>
+      <geometry hdg="5.1800053384014495e+00" length="4.1784733614647518e-01" s="4.2619688264116968e+00" x="2.2132244151182459e+02" y="5.9387347892626366e+01">
+        <spiral curvEnd="-1.1505460713980686e-01" curvStart="-1.3430095841676240e-01"/>
+      </geometry>
+      <geometry hdg="5.1266193890515179e+00" length="3.3421484195519113e-01" s="4.6798161625581720e+00" x="2.2150254671153832e+02" y="5.9010333116952076e+01">
+        <spiral curvEnd="-9.4689116623022568e-02" curvStart="-1.1505460713980686e-01"/>
+      </geometry>
+      <geometry hdg="5.0902864452035717e+00" length="4.1653784629927326e-01" s="5.0140310045133631e+00" x="2.2163272543814011e+02" y="5.8702521150540797e+01">
+        <spiral curvEnd="-7.0335515311429467e-02" curvStart="-9.4689116623022568e-02"/>
+      </geometry>
+      <geometry hdg="5.0555296006828323e+00" length="4.1176141183715043e-01" s="5.4305688508126364e+00" x="2.2178105356530440e+02" y="5.8312031524803785e+01">
+        <spiral curvEnd="-5.9214860311500951e-02" curvStart="-7.0335515311429467e-02"/>
+      </geometry>
+      <geometry hdg="5.0280835421034089e+00" length="3.2940374514457904e-01" s="5.8423302626497868e+00" x="2.2191518995076686e+02" y="5.7922743421762981e+01">
+        <spiral curvEnd="-4.9806781451056506e-02" curvStart="-5.9214860311500951e-02"/>
+      </geometry>
+      <geometry hdg="5.0097134322121075e+00" length="4.1174584523732705e-01" s="6.1717340077943659e+00" x="2.2201523184915945e+02" y="5.7608901933810195e+01">
+        <spiral curvEnd="-3.6024819559975302e-02" curvStart="-4.9806781451056506e-02"/>
+      </geometry>
+      <geometry hdg="4.9913002135730089e+00" length="3.2938960607565360e-01" s="6.5834798530316929e+00" x="2.2213277633974067e+02" y="5.7214295330955188e+01">
+        <spiral curvEnd="-2.1324803023260019e-02" curvStart="-3.6024819559975302e-02"/>
+      </geometry>
+      <geometry hdg="4.9813883216132933e+00" length="4.1173023859227786e-01" s="6.9128694591073465e+00" x="2.2222216179569753e+02" y="5.6897265712315075e+01">
+        <spiral curvEnd="-7.8827710237099977e-05" curvStart="-2.1324803023260019e-02"/>
+      </geometry>
+      <geometry hdg="4.9759691077367627e+00" length="3.2938097291331658e-01" s="7.3245996976996244e+00" x="2.2233047247148937e+02" y="5.6500036155756369e+01">
+        <spiral curvEnd="1.7938179580293076e-02" curvStart="-7.8827710237099977e-05"/>
+      </geometry>
+      <geometry hdg="4.9780983086014912e+00" length="4.1311557194758830e-01" s="7.6539806706129410e+00" x="2.2241639769877619e+02" y="5.6182059765711422e+01">
+        <spiral curvEnd="3.8447567557759001e-02" curvStart="1.7938179580293076e-02"/>
+      </geometry>
+      <geometry hdg="4.9902977073844808e+00" length="3.3494273979874301e-01" s="8.0670962425605293e+00" x="2.2252605383985536e+02" y="5.5785208143848429e+01">
+        <spiral curvEnd="2.5535925147413246e-02" curvStart="3.8447567557759001e-02"/>
+      </geometry>
+      <geometry hdg="5.0013375999695144e+00" length="4.1867655272128879e-01" s="8.4020389823592723e+00" x="2.2261938820243014e+02" y="5.5463533963605308e+01">
+        <spiral curvEnd="1.7079209327671371e-02" curvStart="2.5535925147413246e-02"/>
+      </geometry>
+      <geometry hdg="5.0105121019914769e+00" length="3.3493948882163771e-01" s="8.8207155350805611e+00" x="2.2274029555283281e+02" y="5.5062696566250352e+01">
+        <spiral curvEnd="1.1995705638205916e-02" curvStart="1.7079209327671371e-02"/>
+      </geometry>
+      <geometry hdg="5.0155469284435696e+00" length="4.1867222987903219e-01" s="9.1556550239021988e+00" x="2.2283932377245296e+02" y="5.4742731098304652e+01">
+        <spiral curvEnd="6.4261011614539587e-03" curvStart="1.1995705638205916e-02"/>
+      </geometry>
+      <geometry hdg="5.0196813937256142e+00" length="3.3493623650330484e-01" s="9.5743272537812310e+00" x="2.2296504011197933e+02" y="5.4343379265406284e+01">
+        <spiral curvEnd="5.8451374099997601e-03" curvStart="6.4261011614539587e-03"/>
+      </geometry>
+      <geometry hdg="5.0218144338493698e+00" length="4.1866898295784871e-01" s="9.9092634902845358e+00" x="2.2306661322160446e+02" y="5.4024215743219976e+01">
+        <spiral curvEnd="2.5260326292333461e-03" curvStart="5.8451374099997601e-03"/>
+      </geometry>
+      <geometry hdg="5.0238006010554939e+00" length="3.3493470626262400e-01" s="1.0327932473242385e+01" x="2.2319445956374119e+02" y="5.3625543951360122e+01">
+        <spiral curvEnd="0.0000000000000000e+00" curvStart="2.5260326292333461e-03"/>
+      </geometry>
+    </planView>
+    <elevationProfile>
+      <elevation a="1.1290393269139607e+00" b="-6.5040788403031388e-02" c="-1.5767975449146873e-02" d="1.7993175681542449e-03" s="0.0000000000000000e+00"/>
+      <elevation a="8.5993326852959184e-01" b="-9.8688519451893622e-02" c="-3.2675685173770681e-02" d="6.6397319733923817e-03" s="2.7566608523600507e+00"/>
+      <elevation a="4.8162423437794033e-01" b="-1.1638799847111243e-01" c="-2.7584054452699677e-02" d="8.9477212536103485e-03" s="5.4305688508126373e+00"/>
+      <elevation a="1.4492043698176454e-01" b="-6.7700316809220271e-02" c="-4.3258424844060239e-03" d="3.4605379986215393e-03" s="8.0670962425605310e+00"/>
+    </elevationProfile>
+    <lateralProfile>
+      <superelevation a="-0.0000000000000000e+00" b="-3.1024793852982247e-03" c="-1.8045915637716651e-04" d="1.4684930135529033e-04" s="0.0000000000000000e+00"/>
+      <superelevation a="-6.8035821355495263e-03" b="-6.9314757950014922e-04" c="-8.3465746500346792e-06" d="3.4429345735491660e-05" s="2.7566608523600507e+00"/>
+      <superelevation a="-8.0343696161784880e-03" b="-1.4683553428255223e-04" c="9.5903119059909830e-04" d="-1.6153513034019716e-04" s="5.4305688508126373e+00"/>
+      <superelevation a="-4.5907103278387184e-03" b="1.2965291293146302e-03" c="2.1969869882668461e-04" d="-2.9741654465706423e-05" s="8.0670962425605310e+00"/>
+    </lateralProfile>
+    <lanes>
+      <laneOffset a="7.2750000000000039e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00" s="0.0000000000000000e+00"/>
+      <laneSection s="0.0000000000000000e+00" singleSide="false">
+        <center>
+          <lane id="0" level="false" type="none">
+            <link>
+              <predecessor id="0"/>
+              <successor id="0"/>
+            </link>
+            <roadMark color="standard" height="0.0000000000000000e+00" laneChange="none" material="standard" sOffset="0.0000000000000000e+00" type="none" weight="standard" width="0.0000000000000000e+00"/>
+          </lane>
+        </center>
+        <right>
+          <lane id="-1" level="false" type="driving">
+            <link>
+              <predecessor id="0"/>
+              <successor id="0"/>
+            </link>
+            <width a="1.4550000000000008e+01" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00" sOffset="0.0000000000000000e+00"/>
+            <roadMark color="standard" height="0.0000000000000000e+00" laneChange="none" material="standard" sOffset="0.0000000000000000e+00" type="none" weight="standard" width="0.0000000000000000e+00"/>
+          </lane>
+        </right>
+      </laneSection>
+    </lanes>
+    <objects/>
+    <signals/>
+  </road>
+
+  <road id="7" junction="1" length="1.9808578020034147e+01" name="Road 7">
+    <link/>
+    <planView>
+      <geometry hdg="5.8026701557316274e-01" length="4.9911377972817430e+00" s="0.0000000000000000e+00" x="1.1166781159038997e+02" y="2.4502729851125757e+01">
+        <line/>
+      </geometry>
+      <geometry hdg="5.8332241819601505e-01" length="4.9911377352743944e+00" s="4.9911377972817430e+00" x="1.1583947871966561e+02" y="2.7242918110543023e+01">
+        <line/>
+      </geometry>
+      <geometry hdg="5.8614445868481257e-01" length="4.9911377760745719e+00" s="9.9822755325561374e+00" x="1.2000000004527929e+02" y="3.0000000016344238e+01">
+        <line/>
+      </geometry>
+      <geometry hdg="5.8309576025928067e-01" length="4.8351647114034382e+00" s="1.4973413308630709e+01" x="1.2416052140258546e+02" y="3.2757081874334801e+01">
+        <line/>
+      </geometry>
+    </planView>
+    <elevationProfile>
+      <elevation a="5.8816447649395727e+00" b="1.9054399294008965e-12" c="-6.5200766062955007e-12" d="3.2546288241398025e-13" s="0.0000000000000000e+00"/>
+      <elevation a="5.8816447648212886e+00" b="-2.8614522107838695e-11" c="-2.2276618797889167e-11" d="1.3024738786890979e-12" s="4.9911377972817430e+00"/>
+      <elevation a="5.8816447642636600e+00" b="-1.3048235244142510e-10" c="-3.4144616889850446e-11" d="1.9559055671393295e-12" s="9.9822755325561374e+00"/>
+      <elevation a="5.8816447629625213e+00" b="-2.8713588845430631e-10" c="-4.8432311834737784e-11" d="2.8923854633848690e-12" s="1.4973413308630709e+01"/>
+    </elevationProfile>
+    <lateralProfile>
+      <superelevation a="-0.0000000000000000e+00" b="-8.4227125117162106e-15" c="-1.7173629070691065e-15" d="1.0031108527141981e-16" s="0.0000000000000000e+00"/>
+      <superelevation a="-7.4655887495153648e-14" b="-1.4779876983129185e-14" c="-7.0748978839625551e-15" d="1.0106130377714546e-15" s="4.9911377972817430e+00"/>
+      <superelevation a="-1.9941306825948019e-13" b="-7.4917432019321822e-15" c="-7.4480531761717473e-17" d="1.1028075257597619e-16" s="9.9822755325561374e+00"/>
+      <superelevation a="-2.2446371489406661e-13" b="-3.8822954766322842e-15" c="1.3296526734185218e-14" d="-7.9145550166542664e-16" s="1.4973413308630709e+01"/>
+    </lateralProfile>
+    <lanes>
+      <laneOffset a="7.2749999999999977e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00" s="0.0000000000000000e+00"/>
+      <laneSection s="0.0000000000000000e+00" singleSide="false">
+        <center>
+          <lane id="0" level="false" type="none">
+            <link>
+              <predecessor id="0"/>
+              <successor id="0"/>
+            </link>
+            <roadMark color="standard" height="0.0000000000000000e+00" laneChange="none" material="standard" sOffset="0.0000000000000000e+00" type="none" weight="standard" width="0.0000000000000000e+00"/>
+          </lane>
+        </center>
+        <right>
+          <lane id="-1" level="false" type="driving">
+            <link>
+              <predecessor id="0"/>
+              <successor id="0"/>
+            </link>
+            <width a="1.4549999999999995e+01" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00" sOffset="0.0000000000000000e+00"/>
+            <roadMark color="standard" height="0.0000000000000000e+00" laneChange="none" material="standard" sOffset="0.0000000000000000e+00" type="none" weight="standard" width="0.0000000000000000e+00"/>
+          </lane>
+        </right>
+      </laneSection>
+    </lanes>
+    <objects/>
+    <signals/>
+  </road>
+
+  <road id="9" junction="1" length="1.9932278116238866e+01" name="Road 9">
+    <link/>
+    <planView>
+      <geometry hdg="3.8482818088994355e+00" length="5.0628963762836889e+00" s="0.0000000000000000e+00" x="1.2833218862714273e+02" y="3.5497269988804334e+01">
+        <spiral curvEnd="7.5775664622464434e-02" curvStart="9.6224868268908329e-04"/>
+      </geometry>
+      <geometry hdg="4.0251384972304693e+00" length="4.9958130807021046e+00" s="5.0628963762836889e+00" x="1.2466849374219666e+02" y="3.2009036244741679e+01">
+        <spiral curvEnd="3.9153122022825726e-02" curvStart="7.5775664622464434e-02"/>
+      </geometry>
+      <geometry hdg="4.2957219314980941e+00" length="4.9872473824681016e+00" s="1.0058709456985794e+01" x="1.2209713596199198e+02" y="2.7743169052529133e+01">
+        <spiral curvEnd="5.1390349123970731e-02" curvStart="3.9153122022825726e-02"/>
+      </geometry>
+      <geometry hdg="4.5214792563850175e+00" length="4.8863212767849706e+00" s="1.5045956839453895e+01" x="1.2056918884933079e+02" y="2.3008563186041172e+01">
+        <spiral curvEnd="0.0000000000000000e+00" curvStart="5.1390349123970731e-02"/>
+      </geometry>
+    </planView>
+    <elevationProfile>
+      <elevation a="5.8816447606137103e+00" b="1.0012825517822928e-02" c="2.8313679100920120e-04" d="-6.2795319257129628e-05" s="0.0000000000000000e+00"/>
+      <elevation a="5.9321149669956696e+00" b="7.5536536588381676e-03" c="3.1124463418894969e-04" d="-7.0242721076100342e-05" s="5.0628963762836889e+00"/>
+      <elevation a="5.9692368131840059e+00" b="5.0175683163196441e-03" c="2.9810539006191008e-04" d="-7.6915749073955267e-05" s="1.0058709456985794e+01"/>
+      <elevation a="5.9921601713594423e+00" b="2.0566961885787206e-03" c="1.1468296634969754e-04" d="-4.1472738268606803e-05" s="1.5045956839453895e+01"/>
+    </elevationProfile>
+    <lateralProfile>
+      <superelevation a="-0.0000000000000000e+00" b="1.1512164497680068e-04" c="5.1038581366599201e-06" d="-1.9989477123486302e-06" s="0.0000000000000000e+00"/>
+      <superelevation a="4.4871733832864733e-04" b="1.1476869534093711e-05" c="-3.7485269200378806e-07" d="-1.0529101838385561e-07" s="5.0628963762836889e+00"/>
+      <superelevation a="4.8281909815402370e-04" b="6.1203356449229303e-06" c="-2.1172507181773315e-05" d="2.0593246136172242e-06" s="1.0058709456985794e+01"/>
+      <superelevation a="2.3433001465647277e-04" b="-4.2657331282849584e-05" c="-1.8198268153198503e-06" d="2.4312548638544649e-07" s="1.5045956839453895e+01"/>
+    </lateralProfile>
+    <lanes>
+      <laneOffset a="7.2749999999999977e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00" s="0.0000000000000000e+00"/>
+      <laneSection s="0.0000000000000000e+00" singleSide="false">
+        <center>
+          <lane id="0" level="false" type="none">
+            <link>
+              <predecessor id="0"/>
+              <successor id="0"/>
+            </link>
+            <roadMark color="standard" height="0.0000000000000000e+00" laneChange="none" material="standard" sOffset="0.0000000000000000e+00" type="none" weight="standard" width="0.0000000000000000e+00"/>
+          </lane>
+        </center>
+        <right>
+          <lane id="-1" level="false" type="driving">
+            <link>
+              <predecessor id="0"/>
+              <successor id="0"/>
+            </link>
+            <width a="1.4549999999999995e+01" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00" sOffset="0.0000000000000000e+00"/>
+            <roadMark color="standard" height="0.0000000000000000e+00" laneChange="none" material="standard" sOffset="0.0000000000000000e+00" type="none" weight="standard" width="0.0000000000000000e+00"/>
+          </lane>
+        </right>
+      </laneSection>
+    </lanes>
+    <objects/>
+    <signals/>
+  </road>
+
+  <road id="11" junction="2" length="9.9043264202386148e+00" name="Road 11">
+    <link/>
+    <planView>
+      <geometry hdg="6.2152638498100998e+00" length="2.4955803363287576e+00" s="0.0000000000000000e+00" x="2.1813926539441948e+02" y="6.2076853870531473e+01">
+        <line/>
+      </geometry>
+      <geometry hdg="6.2090916380177328e+00" length="2.4955826319818595e+00" s="2.4955803363287576e+00" x="2.2062876329927769e+02" y="6.1902779147145012e+01">
+        <line/>
+      </geometry>
+      <geometry hdg="6.1996772309257215e+00" length="2.4955783424602647e+00" s="4.9911629683106167e+00" x="2.2311652035681436e+02" y="6.1705416466655166e+01">
+        <line/>
+      </geometry>
+      <geometry hdg="6.1919345519251685e+00" length="2.4175851094677343e+00" s="7.4867413107708813e+00" x="2.2560263698849593e+02" y="6.1488377534147858e+01">
+        <line/>
+      </geometry>
+    </planView>
+    <elevationProfile>
+      <elevation a="1.1290393269139607e+00" b="-4.4813373051653303e-02" c="-4.5569450414365735e-03" d="1.0332361405864089e-03" s="0.0000000000000000e+00"/>
+      <elevation a="1.0024800505288245e+00" b="-4.4945301707189786e-02" c="-4.5708605736696183e-03" d="1.0364757252694786e-03" s="2.4955803363287576e+00"/>
+      <elevation a="8.7554812612029465e-01" b="-4.5076483911907536e-02" c="-4.5836907091602814e-03" d="1.0395133527153358e-03" s="4.9911629683106167e+00"/>
+      <elevation a="7.4824952608239514e-01" b="-4.5205689366094232e-02" c="-4.5956905783654418e-03" d="1.0422861288288592e-03" s="7.4867413107708813e+00"/>
+    </elevationProfile>
+    <lateralProfile>
+      <superelevation a="-0.0000000000000000e+00" b="2.9969927394588330e-05" c="1.4857021509812199e-06" d="-1.3584392674549056e-06" s="0.0000000000000000e+00"/>
+      <superelevation a="6.2921718157152849e-05" b="1.1187357231910333e-05" c="1.3036045993264880e-06" d="-9.3906715877195196e-07" s="2.4955803363287576e+00"/>
+      <superelevation a="8.4005487023363525e-05" b="7.5146644175759860e-07" c="-5.1530767938234675e-06" d="6.6222519552451478e-07" s="4.9911629683106167e+00"/>
+      <superelevation a="6.3086730729993616e-05" b="-1.0133480152433866e-05" c="-8.0213970003283787e-06" d="9.2697379604539588e-07" s="7.4867413107708813e+00"/>
+    </lateralProfile>
+    <lanes>
+      <laneOffset a="7.2750000000000039e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00" s="0.0000000000000000e+00"/>
+      <laneSection s="0.0000000000000000e+00" singleSide="false">
+        <center>
+          <lane id="0" level="false" type="none">
+            <link>
+              <predecessor id="0"/>
+              <successor id="0"/>
+            </link>
+            <roadMark color="standard" height="0.0000000000000000e+00" laneChange="none" material="standard" sOffset="0.0000000000000000e+00" type="none" weight="standard" width="0.0000000000000000e+00"/>
+          </lane>
+        </center>
+        <right>
+          <lane id="-1" level="false" type="driving">
+            <link>
+              <predecessor id="0"/>
+              <successor id="0"/>
+            </link>
+            <width a="1.4550000000000008e+01" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00" sOffset="0.0000000000000000e+00"/>
+            <roadMark color="standard" height="0.0000000000000000e+00" laneChange="none" material="standard" sOffset="0.0000000000000000e+00" type="none" weight="standard" width="0.0000000000000000e+00"/>
+          </lane>
+        </right>
+      </laneSection>
+    </lanes>
+    <objects/>
+    <signals/>
+  </road>
+
+  <road id="5" junction="-1" length="1.1729146612738097e+01" name="Elevated_Highway">
+    <link>
+      <predecessor elementId="2" elementType="junction"/>
+    </link>
+    <planView>
+      <geometry hdg="6.1819147396811243e+00" length="7.8610122075293258e+00" s="0.0000000000000000e+00" x="2.2808721191825617e+02" y="6.1254376211939388e+01">
+        <line/>
+      </geometry>
+      <geometry hdg="6.1762529775292219e+00" length="3.8681344052087709e+00" s="7.8610122075293258e+00" x="2.3603067478319804e+02" y="6.0433359928567477e+01">
+        <line/>
+      </geometry>
+    </planView>
+    <elevationProfile>
+      <elevation a="6.2059039040783404e-01" b="-4.5423206533361786e-02" c="-1.4798624791882132e-03" d="1.0311416804135049e-04" s="0.0000000000000000e+00"/>
+      <elevation a="2.0809104159907177e-01" b="-4.5926875946633805e-02" c="-2.9659130068046776e-03" d="4.1696062742486951e-04" s="7.8610122075293258e+00"/>
+    </elevationProfile>
+    <lateralProfile>
+      <superelevation a="0.0000000000000000e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00" s="0.0000000000000000e+00"/>
+    </lateralProfile>
+    <lanes>
+      <laneSection s="0.0000000000000000e+00" singleSide="false">
+        <left>
+          <lane id="2" level="false" type="driving">
+            <link>
+              <predecessor id="0"/>
+              <successor id="0"/>
+            </link>
+            <width a="3.6000000000000001e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00" sOffset="0.0000000000000000e+00"/>
+            <roadMark color="standard" height="0.0000000000000000e+00" laneChange="none" material="standard" sOffset="0.0000000000000000e+00" type="solid" weight="standard" width="1.4999999999999999e-01"/>
+          </lane>
+          <lane id="1" level="false" type="driving">
+            <link>
+              <predecessor id="0"/>
+              <successor id="0"/>
+            </link>
+            <width a="3.6000000000000001e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00" sOffset="0.0000000000000000e+00"/>
+            <roadMark color="standard" height="0.0000000000000000e+00" laneChange="none" material="standard" sOffset="0.0000000000000000e+00" type="broken" weight="standard" width="1.4999999999999999e-01">
+              <type name="broken" width="1.4999999999999999e-01">
+                <line length="3.0000000000000000e+00" rule="none" sOffset="0.0000000000000000e+00" space="9.0000000000000000e+00" tOffset="0.0000000000000000e+00" width="1.4999999999999999e-01"/>
+              </type>
+            </roadMark>
+          </lane>
+        </left>
+        <center>
+          <lane id="0" level="false" type="none">
+            <link>
+              <predecessor id="0"/>
+              <successor id="0"/>
+            </link>
+            <roadMark color="yellow" height="0.0000000000000000e+00" laneChange="none" material="standard" sOffset="0.0000000000000000e+00" type="solid solid" weight="standard" width="1.4999999999999999e-01"/>
+          </lane>
+        </center>
+        <right>
+          <lane id="-1" level="false" type="driving">
+            <link>
+              <predecessor id="0"/>
+              <successor id="0"/>
+            </link>
+            <width a="3.5999999999999996e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00" sOffset="0.0000000000000000e+00"/>
+            <roadMark color="standard" height="0.0000000000000000e+00" laneChange="none" material="standard" sOffset="0.0000000000000000e+00" type="broken" weight="standard" width="1.4999999999999999e-01">
+              <type name="broken" width="1.4999999999999999e-01">
+                <line length="3.0000000000000000e+00" rule="none" sOffset="0.0000000000000000e+00" space="9.0000000000000000e+00" tOffset="0.0000000000000000e+00" width="1.4999999999999999e-01"/>
+              </type>
+            </roadMark>
+          </lane>
+          <lane id="-2" level="false" type="driving">
+            <link>
+              <predecessor id="0"/>
+              <successor id="0"/>
+            </link>
+            <width a="3.5999999999999996e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00" sOffset="0.0000000000000000e+00"/>
+            <roadMark color="standard" height="0.0000000000000000e+00" laneChange="none" material="standard" sOffset="0.0000000000000000e+00" type="solid" weight="standard" width="1.4999999999999999e-01"/>
+          </lane>
+        </right>
+      </laneSection>
+    </lanes>
+    <objects/>
+    <signals/>
+  </road>
+
+  <road id="13" junction="2" length="1.1049105912497740e+01" name="Road 13">
+    <link/>
+    <planView>
+      <geometry hdg="2.7667831710751707e+00" length="4.4869137502912038e-01" s="0.0000000000000000e+00" x="2.2808721191825617e+02" y="6.1254376211939388e+01">
+        <spiral curvEnd="-4.4323753464039189e-02" curvStart="-3.6810463565692475e-03"/>
+      </geometry>
+      <geometry hdg="2.7577248696034355e+00" length="3.5901530636432444e-01" s="4.4869137502912038e-01" x="2.2767004171150262e+02" y="6.1419547922807531e+01">
+        <spiral curvEnd="-7.4790135326902332e-02" curvStart="-4.4323753464039189e-02"/>
+      </geometry>
+      <geometry hdg="2.7372969304077337e+00" length="4.4889660930722108e-01" s="8.0770668139344481e-01" x="2.2733809266676937e+02" y="6.1556238996717184e+01">
+        <spiral curvEnd="-1.1291984214926702e-01" curvStart="-7.4790135326902332e-02"/>
+      </geometry>
+      <geometry hdg="2.6974106517167868e+00" length="3.5925129815743584e-01" s="1.2566032907006659e+00" x="2.2692805776468151e+02" y="6.1738811365038998e+01">
+        <spiral curvEnd="-1.4739951831468787e-01" curvStart="-1.1291984214926702e-01"/>
+      </geometry>
+      <geometry hdg="2.6520644513450344e+00" length="4.4924653231257516e-01" s="1.6158545888581017e+00" x="2.2660623648605201e+02" y="6.1898345516329151e+01">
+        <spiral curvEnd="-1.9343234171928411e-01" curvStart="-1.4739951831468787e-01"/>
+      </geometry>
+      <geometry hdg="2.5785340454122680e+00" length="3.5952143397689218e-01" s="2.0651011211706769e+00" x="2.2621593859133409e+02" y="6.2120526992361853e+01">
+        <spiral curvEnd="-2.3685081377815798e-01" curvStart="-1.9343234171928411e-01"/>
+      </geometry>
+      <geometry hdg="2.5038458985781444e+00" length="4.4704004661880337e-01" s="2.4246225551475691e+00" x="2.2591726431053360e+02" y="6.2320472646663525e+01">
+        <spiral curvEnd="-2.8818992821960376e-01" curvStart="-2.3685081377815798e-01"/>
+      </geometry>
+      <geometry hdg="2.3846757399486496e+00" length="4.3719988385940312e-01" s="2.8716626017663724e+00" x="2.2556873439346953e+02" y="6.2603929320666161e+01">
+        <spiral curvEnd="-2.4759732964805406e-01" curvStart="-2.8818992821960376e-01"/>
+      </geometry>
+      <geometry hdg="2.2674883675089044e+00" length="3.4969832357036834e-01" s="3.3088624856257756e+00" x="2.2526599398803185e+02" y="6.2919027266211003e+01">
+        <spiral curvEnd="-2.2529655802699225e-01" curvStart="-2.4759732964805406e-01"/>
+      </geometry>
+      <geometry hdg="2.1845624892176461e+00" length="4.3701895520873224e-01" s="3.6585608091961439e+00" x="2.2505029067705195e+02" y="6.3194173600506467e+01">
+        <spiral curvEnd="-2.0496058330190950e-01" curvStart="-2.2529655802699225e-01"/>
+      </geometry>
+      <geometry hdg="2.0896740216063145e+00" length="3.4952178980472581e-01" s="4.0955797644048761e+00" x="2.2481265493965202e+02" y="6.3560769060337194e+01">
+        <spiral curvEnd="-1.9193449721487282e-01" curvStart="-2.0496058330190950e-01"/>
+      </geometry>
+      <geometry hdg="2.0194811438991414e+00" length="4.3679548459545092e-01" s="4.4451015542096020e+00" x="2.2464749844715982e+02" y="6.3868754846692333e+01">
+        <spiral curvEnd="-1.8074967745682793e-01" curvStart="-1.9193449721487282e-01"/>
+      </geometry>
+      <geometry hdg="1.9370627346222531e+00" length="3.4937571476376839e-01" s="4.8818970388050529e+00" x="2.2447126525658942e+02" y="6.4268317139402626e+01">
+        <spiral curvEnd="-1.6717243166349588e-01" curvStart="-1.8074967745682793e-01"/>
+      </geometry>
+      <geometry hdg="1.8752456612887383e+00" length="4.3480018105874585e-01" s="5.2312727535688213e+00" x="2.2435386145007237e+02" y="6.4597330687152635e+01">
+        <spiral curvEnd="-1.5128268261364275e-01" curvStart="-1.6717243166349588e-01"/>
+      </geometry>
+      <geometry hdg="1.8062906878633236e+00" length="4.2727210147991190e-01" s="5.6660729346275671e+00" x="2.2423488633724730e+02" y="6.5017407016370925e+01">
+        <spiral curvEnd="-1.6088784458120350e-01" curvStart="-1.5128268261364275e-01"/>
+      </geometry>
+      <geometry hdg="1.7395072484852998e+00" length="3.4182674545836456e-01" s="6.0933450361074790e+00" x="2.2414617942348866e+02" y="6.5435290730030019e+01">
+        <spiral curvEnd="-1.6461500556507716e-01" curvStart="-1.6088784458120350e-01"/>
+      </geometry>
+      <geometry hdg="1.6837656694610339e+00" length="4.2730231006074249e-01" s="6.4351717815658436e+00" x="2.2409580148308714e+02" y="6.5773340304206229e+01">
+        <spiral curvEnd="-1.6627556040249766e-01" curvStart="-1.6461500556507716e-01"/>
+      </geometry>
+      <geometry hdg="1.6131712458934693e+00" length="3.4186097049493647e-01" s="6.8624740916265861e+00" x="2.2405962850985981e+02" y="6.6199019558288342e+01">
+        <spiral curvEnd="-1.6891605806680710e-01" curvStart="-1.6627556040249766e-01"/>
+      </geometry>
+      <geometry hdg="1.5560181150278369e+00" length="4.2734944606792080e-01" s="7.2043350621215225e+00" x="2.2405245033619534e+02" y="6.6540757427944072e+01">
+        <spiral curvEnd="-1.7474490446177993e-01" curvStart="-1.6891605806680710e-01"/>
+      </geometry>
+      <geometry hdg="1.4831631881557565e+00" length="3.4189434242275585e-01" s="7.6316845081894433e+00" x="2.2407116745889428e+02" y="6.6967600334154483e+01">
+        <spiral curvEnd="-1.8223168062250311e-01" curvStart="-1.7474490446177993e-01"/>
+      </geometry>
+      <geometry hdg="1.4227349522888111e+00" length="4.2736423473887619e-01" s="7.9735788506121992e+00" x="2.2410873469370259e+02" y="6.7307373091820054e+01">
+        <spiral curvEnd="-1.8830375332287602e-01" curvStart="-1.8223168062250311e-01"/>
+      </geometry>
+      <geometry hdg="1.3415734796311813e+00" length="3.4183540335044427e-01" s="8.4009430853510754e+00" x="2.2418515261297085e+02" y="6.7727751510768826e+01">
+        <spiral curvEnd="-1.5134374433380457e-01" curvStart="-1.8830375332287602e-01"/>
+      </geometry>
+      <geometry hdg="1.2821989078090892e+00" length="4.2724435310807252e-01" s="8.7427784887015196e+00" x="2.2427053206743557e+02" y="6.8058705829725341e+01">
+        <spiral curvEnd="-1.1913580414088541e-01" curvStart="-1.5134374433380457e-01"/>
+      </geometry>
+      <geometry hdg="1.2232073179375411e+00" length="3.4174381019285427e-01" s="9.1700228418095922e+00" x="2.2440222925452903e+02" y="6.8465096009968335e+01">
+        <spiral curvEnd="-9.6518049876277545e-02" curvStart="-1.1913580414088541e-01"/>
+      </geometry>
+      <geometry hdg="1.1854498908936866e+00" length="4.2711205830782717e-01" s="9.5117666520024464e+00" x="2.2452335943377921e+02" y="6.8784644451035845e+01">
+        <spiral curvEnd="-6.6720664372932253e-02" curvStart="-9.6518049876277545e-02"/>
+      </geometry>
+      <geometry hdg="1.1490870806473834e+00" length="3.4163938430517327e-01" s="9.9388787103102736e+00" x="2.2469002606871663e+02" y="6.9177882959224476e+01">
+        <spiral curvEnd="-4.7944872329327683e-02" curvStart="-6.6720664372932253e-02"/>
+      </geometry>
+      <geometry hdg="1.1287921037461826e+00" length="4.2700356205256185e-01" s="1.0280518094615447e+01" x="2.2483239991765814e+02" y="6.9488447105205211e+01">
+        <spiral curvEnd="-2.0674179383009993e-02" curvStart="-4.7944872329327683e-02"/>
+      </geometry>
+      <geometry hdg="1.1132052849094565e+00" length="3.4158425582973173e-01" s="1.0707521656668009e+01" x="2.2501783760998012e+02" y="6.9873088881879596e+01">
+        <spiral curvEnd="0.0000000000000000e+00" curvStart="-2.0674179383009993e-02"/>
+      </geometry>
+    </planView>
+    <elevationProfile>
+      <elevation a="6.2059039040783404e-01" b="-8.9573452760951574e-03" c="-1.1567144308401724e-02" d="1.1919730204124617e-03" s="0.0000000000000000e+00"/>
+      <elevation a="5.2380645529699188e-01" b="-3.7913880585462870e-02" c="-2.5226642036241767e-02" d="4.3688147943406136e-03" s="2.8716626017663724e+00"/>
+      <elevation a="3.1079165503715378e-01" b="-6.6341389038630821e-02" c="-1.8635332507701788e-02" d="5.3292079184472816e-03" s="5.6660729346275671e+00"/>
+      <elevation a="9.7218871680463281e-02" b="-4.3542710065909387e-02" c="-2.3194188158178132e-03" d="1.8988548991144502e-03" s="8.4009430853510754e+00"/>
+    </elevationProfile>
+    <lateralProfile>
+      <superelevation a="-0.0000000000000000e+00" b="6.1019637698937262e-05" c="8.0826859842124576e-06" d="-1.1416284731201424e-06" s="0.0000000000000000e+00"/>
+      <superelevation a="2.2002191513966279e-04" b="6.6952161090911856e-05" c="4.7462884962451167e-05" d="-1.3848756330005939e-05" s="2.8716626017663724e+00"/>
+      <superelevation a="4.7332444235893573e-04" b="1.0120361041135701e-06" c="-6.2808842083911308e-06" d="3.2004930104946933e-07" s="5.6660729346275671e+00"/>
+      <superelevation a="4.3338301423361930e-04" b="-1.2205633901158252e-05" c="-7.3852736611439661e-05" d="8.3617413091132277e-06" s="8.4009430853510754e+00"/>
+    </lateralProfile>
+    <lanes>
+      <laneOffset a="7.2749999999999950e+00" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00" s="0.0000000000000000e+00"/>
+      <laneSection s="0.0000000000000000e+00" singleSide="false">
+        <center>
+          <lane id="0" level="false" type="none">
+            <link>
+              <predecessor id="0"/>
+              <successor id="0"/>
+            </link>
+            <roadMark color="standard" height="0.0000000000000000e+00" laneChange="none" material="standard" sOffset="0.0000000000000000e+00" type="none" weight="standard" width="0.0000000000000000e+00"/>
+          </lane>
+        </center>
+        <right>
+          <lane id="-1" level="false" type="driving">
+            <link>
+              <predecessor id="0"/>
+              <successor id="0"/>
+            </link>
+            <width a="1.4549999999999990e+01" b="0.0000000000000000e+00" c="0.0000000000000000e+00" d="0.0000000000000000e+00" sOffset="0.0000000000000000e+00"/>
+            <roadMark color="standard" height="0.0000000000000000e+00" laneChange="none" material="standard" sOffset="0.0000000000000000e+00" type="none" weight="standard" width="0.0000000000000000e+00"/>
+          </lane>
+        </right>
+      </laneSection>
+    </lanes>
+    <objects/>
+    <signals/>
+  </road>
+
+  <junction id="1" name="Junction 1">
+    <connection connectingRoad="7" contactPoint="start" id="1" incomingRoad="1"/>
+    <connection connectingRoad="8" contactPoint="start" id="2" incomingRoad="1"/>
+    <connection connectingRoad="9" contactPoint="start" id="3" incomingRoad="1"/>
+    <connection connectingRoad="10" contactPoint="start" id="4" incomingRoad="1"/>
+  </junction>
+
+  <junction id="2" name="Junction 2">
+    <connection connectingRoad="11" contactPoint="end" id="1" incomingRoad="2"/>
+    <connection connectingRoad="12" contactPoint="end" id="2" incomingRoad="2"/>
+    <connection connectingRoad="13" contactPoint="start" id="3" incomingRoad="2"/>
+    <connection connectingRoad="14" contactPoint="start" id="4" incomingRoad="2"/>
+  </junction>
+
+</OpenDRIVE>

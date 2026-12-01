@@ -17,6 +17,10 @@ This project implements a 3D virtual test track for autonomous driving simulatio
    main_test_track
    ```
 4. The simulation will execute end-to-end, visualize the 3D virtual track and sensor detections, and export the `.xodr` OpenDRIVE file automatically.
+## Engineering Challenges & Future Scope
+1. **Sensor Noise & Occlusions:** Parked trucks create blind spots, requiring multi-sensor fusion (LiDAR + Radar + Camera) to improve detection accuracy over distance.
+2. **Closed-Loop Collision Avoidance:** Integrating Autonomous Emergency Braking (AEB) in Simulink so the ego vehicle dynamically stops for sudden pedestrians or cross-traffic.
+3. **OpenDRIVE Validation:** Validating `.xodr` road elevation and junction continuity directly inside RoadRunner.
 
 ## Author
 - **Mallepalle Niharika** (G Pullaiah College of Engineering and Technology, India)
